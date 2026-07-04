@@ -1,0 +1,13 @@
+{
+  "name": "dbquery-natural-language",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Demo: query a multi-table SQLite database using natural language via an LLM. Python/FastAPI backend, React frontend.",
+  "workspaces": [
+    "client"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w client",
+    "build": "npm run build -w client"
+  }
+}

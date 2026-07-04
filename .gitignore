@@ -1,0 +1,29 @@
+# Dependencies / build output
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# Env / secrets
+.env
+.env.local
+
+# Dummy database (regenerated via `python -m app.db.seed`)
+server/data/*.db
+server/data/*.db-journal
+
+# Test / coverage artifacts
+coverage/
+htmlcov/
+.pytest_cache/
+.coverage
+
+# Logs
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
