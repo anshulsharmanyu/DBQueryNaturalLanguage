@@ -1,11 +1,9 @@
 # DBQueryNaturalLanguage
 
-[![CI](https://github.com/YOUR_USERNAME/DBQueryNaturalLanguage/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/DBQueryNaturalLanguage/actions/workflows/ci.yml)
+[![CI](https://github.com/anshulsharmanyu/DBQueryNaturalLanguage/actions/workflows/ci.yml/badge.svg)](https://github.com/anshulsharmanyu/DBQueryNaturalLanguage/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
 ![Node 20](https://img.shields.io/badge/node-20-green)
-
-> Replace `YOUR_USERNAME` above with your actual GitHub username/org once this is pushed, so the CI badge resolves.
 
 A demo project for learning how an LLM can translate natural-language questions
 (including aggregations and joins) into SQL against a real multi-table
